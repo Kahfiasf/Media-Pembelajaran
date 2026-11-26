@@ -1,0 +1,1353 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Pembelajaran — Jaringan Komputer Fase E SMK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Toast notification -->
+    <div class="toast" id="toast"><span id="toast-msg"></span></div>
+
+    <div class="layout">
+      <!-- ==================== SIDEBAR ==================== -->
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-badge">Fase E · TKJ · SMK</div>
+          <h1>Jaringan Komputer</h1>
+          <p>Media dan Jaringan Telekomunikasi</p>
+        </div>
+        <nav class="sidebar-nav">
+          <div class="nav-label">Navigasi</div>
+          <button class="nav-item active" data-target="home">
+            <span class="num">H</span><span>Beranda</span>
+          </button>
+          <div class="nav-label" style="margin-top: 10px">Materi</div>
+          <button class="nav-item" data-target="m1">
+            <span class="num">1</span><span>Pengertian Jaringan</span>
+          </button>
+          <button class="nav-item" data-target="m2">
+            <span class="num">2</span><span>Perangkat Jaringan</span>
+          </button>
+          <button class="nav-item" data-target="m3">
+            <span class="num">3</span><span>Topologi Jaringan</span>
+          </button>
+          <button class="nav-item" data-target="m4">
+            <span class="num">4</span><span>Jenis-jenis Jaringan</span>
+          </button>
+        </nav>
+        <div class="sidebar-footer">
+          <button class="sound-toggle" id="soundToggle">
+            <svg width="14" height="14" viewBox="0 0 24 24">
+              <path
+                d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"
+              />
+            </svg>
+            <span id="soundLabel">Suara Aktif</span>
+          </button>
+          <button class="sound-toggle" id="resetProgress" style="margin-top: 8px">
+            <span>Reset Progres</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- ==================== MAIN ==================== -->
+      <div class="main">
+        <!-- TOPBAR -->
+        <header class="topbar">
+          <div>
+            <div class="topbar-title" id="topbar-title">Beranda</div>
+            <div class="topbar-sub">
+              Elemen CP: Media &amp; Jaringan Telekomunikasi — Fase E
+            </div>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-bar">
+              <div
+                class="progress-fill"
+                id="progress-fill"
+                style="width: 0%"
+              ></div>
+            </div>
+            <span class="progress-text" id="progress-text">0%</span>
+          </div>
+        </header>
+
+        <div class="content">
+          <!-- ========================================
+           HOME
+      ======================================== -->
+          <section class="section active" id="home">
+            <div class="page-hero">
+              <div class="tag">Fase E · SMK / TKJ · Kelas X</div>
+              <h2>Dasar-Dasar Jaringan Komputer</h2>
+              <p>Media pembelajaran berbasis web Pembelajaran</p>
+            </div>
+
+            <div class="info-grid">
+              <div class="info-item">
+                <div class="label">Fase</div>
+                <div class="value">Fase E</div>
+              </div>
+              <div class="info-item">
+                <div class="label">Elemen CP</div>
+                <div class="value">Media &amp; Jaringan</div>
+              </div>
+              <div class="info-item">
+                <div class="label">Tahap ATP</div>
+                <div class="value">Tahap 2 / TP 6</div>
+              </div>
+              <div class="info-item">
+                <div class="label">Total Modul</div>
+                <div class="value">4 Modul</div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- CP CARD -->
+            <div class="card cp-card">
+              <h3>
+                <span class="cp-label">CP</span>
+                Capaian Pembelajaran — Elemen Media &amp; Jaringan
+                Telekomunikasi
+              </h3>
+              <p>
+                Pada akhir Fase E, peserta didik mampu memahami
+                <strong>prinsip dasar sistem jaringan</strong>, termasuk konsep
+                <span class="key-term">IP Address</span>,
+                <span class="key-term">Networking Services</span>, dan
+                <span class="key-term">WLAN/Wireless Access Point</span>, serta
+                mampu mengidentifikasi berbagai jenis jaringan, perangkat, dan
+                topologi yang digunakan dalam infrastruktur jaringan
+                telekomunikasi.
+              </p>
+              <div class="cp-ref">
+                Sumber: Dokumen ATP — Elemen CP: Media dan Jaringan
+                Telekomunikasi (Tahap 2 / <strong>TP 6.1</strong> &amp;
+                <strong>TP 6.3</strong>)
+              </div>
+            </div>
+
+            <!-- ATP CARD -->
+            <div class="card">
+              <h3>
+                <span class="cp-label atp-label">ATP</span>
+                Alur Tujuan Pembelajaran — TP 6 (Tahap 2)
+              </h3>
+              <ul class="def-list atp-list">
+                <li>
+                  <span class="tp-num">TP 6.1</span>
+                  <span>
+                    <strong
+                      >Memahami prinsip dasar sistem IPV4/IPV6, TCP IP,
+                      Networking Service, dan Sistem Keamanan Jaringan
+                      Telekomunikasi</strong
+                    >
+                    <span class="tp-mod">→ Modul 01, 02, 03</span>
+                    <br /><span class="tp-desc"
+                      >Dipelajari melalui: konsep dasar jaringan komputer,
+                      perangkat jaringan (Router, Switch, NIC, Modem), dan
+                      berbagai topologi jaringan.</span
+                    >
+                  </span>
+                </li>
+                <li>
+                  <span class="tp-num">TP 6.3</span>
+                  <span>
+                    <strong
+                      >Memahami prinsip dasar Sistem Optik dan Sistem
+                      WLAN</strong
+                    >
+                    <span class="tp-mod">→ Modul 02, 04</span>
+                    <br /><span class="tp-desc"
+                      >Dipelajari melalui: media transmisi Kabel Fiber Optik,
+                      perangkat Access Point (WiFi/WLAN), dan klasifikasi
+                      jaringan nirkabel (WLAN, WWAN).</span
+                    >
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- KESESUAIAN CP CARD -->
+            <div class="card cp-align-card">
+              <h3>Kesesuaian Materi dengan Elemen CP</h3>
+              <p>
+                Materi dalam media pembelajaran ini dirancang selaras dengan
+                <strong>Elemen CP: Media dan Jaringan Telekomunikasi</strong>.
+                CP menuntut pemahaman prinsip dasar sistem jaringan, sehingga
+                topik-topik berikut dipilih sebagai konsep fundamental Fase E:
+              </p>
+              <div class="align-grid">
+                <div class="align-item">
+                  <div class="align-icon">01</div>
+                  <div>
+                    <div class="align-title">Pengertian &amp; Manfaat</div>
+                    <div class="align-sub">
+                      Fondasi konseptual jaringan komputer
+                    </div>
+                  </div>
+                </div>
+                <div class="align-item">
+                  <div class="align-icon">02</div>
+                  <div>
+                    <div class="align-title">Perangkat Jaringan</div>
+                    <div class="align-sub">Router, Switch, AP, NIC, Modem</div>
+                  </div>
+                </div>
+                <div class="align-item">
+                  <div class="align-icon">03</div>
+                  <div>
+                    <div class="align-title">Topologi Jaringan</div>
+                    <div class="align-sub">
+                      Bus, Star, Ring, Mesh, Tree, Hybrid
+                    </div>
+                  </div>
+                </div>
+                <div class="align-item">
+                  <div class="align-icon">04</div>
+                  <div>
+                    <div class="align-title">Jenis Jaringan</div>
+                    <div class="align-sub">LAN, MAN, WAN, PAN, WLAN, WWAN</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Cara Menggunakan Media Ini</h3>
+              <ul class="def-list">
+                <li>
+                  <span class="dot"></span
+                  ><span
+                    >Buka setiap modul secara berurutan melalui sidebar kiri
+                    atau kartu modul di bawah ini.</span
+                  >
+                </li>
+                <li>
+                  <span class="dot"></span
+                  ><span
+                    >Tonton video pembelajaran, kemudian baca seluruh materi
+                    teks yang tersedia.</span
+                  >
+                </li>
+                <li>
+                  <span class="dot"></span
+                  ><span
+                    >Kerjakan <strong>Soal Pilihan Ganda</strong> (20 soal) untuk
+                    menguji pemahaman — jawaban langsung dinilai otomatis.</span
+                  >
+                </li>
+                <li>
+                  <span class="dot"></span
+                  ><span
+                    >Kerjakan <strong>Soal Interaktif</strong> (10 soal) berupa
+                    menjodohkan, mengurutkan, mengelompokkan, isian, dan
+                    benar/salah yang menuntut usaha lebih.</span
+                  >
+                </li>
+                <li>
+                  <span class="dot"></span
+                  ><span
+                    >Modul berikutnya <strong>terkunci</strong> sampai kamu
+                    mengerjakan Soal Pilihan Ganda <em>dan</em> Soal Interaktif
+                    pada modul sebelumnya.</span
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="home-grid">
+              <button class="home-module" data-goto="m1">
+                <div class="module-num">Modul 01</div>
+                <h3>Pengertian Jaringan</h3>
+                <p>
+                  Definisi, sejarah, tujuan, dan manfaat jaringan komputer dalam
+                  kehidupan.
+                </p>
+              </button>
+              <button class="home-module" data-goto="m2">
+                <div class="module-num">Modul 02</div>
+                <h3>Perangkat Jaringan</h3>
+                <p>
+                  Perangkat keras yang digunakan untuk membangun dan mengelola
+                  jaringan.
+                </p>
+              </button>
+              <button class="home-module" data-goto="m3">
+                <div class="module-num">Modul 03</div>
+                <h3>Topologi Jaringan</h3>
+                <p>
+                  Berbagai pola dan susunan koneksi antar perangkat dalam
+                  jaringan.
+                </p>
+              </button>
+              <button class="home-module" data-goto="m4">
+                <div class="module-num">Modul 04</div>
+                <h3>Jenis-jenis Jaringan</h3>
+                <p>
+                  Klasifikasi jaringan berdasarkan jangkauan: PAN, LAN, MAN, dan
+                  WAN.
+                </p>
+              </button>
+            </div>
+          </section>
+
+          <!-- ========================================
+           MODUL 1 — PENGERTIAN JARINGAN
+      ======================================== -->
+          <section class="section" id="m1">
+            <div class="page-hero">
+              <div class="tag">Modul 01 · TP 6.1</div>
+              <h2>Pengertian &amp; Manfaat Jaringan Komputer</h2>
+              <p>
+                Memahami prinsip dasar jaringan komputer — definisi, sejarah,
+                TCP IP, dan manfaatnya — sesuai <strong>TP 6.1</strong>: Prinsip
+                Dasar Sistem IPV4/IPV6, TCP IP &amp; Networking Service.
+              </p>
+            </div>
+
+            <div class="module-tabs" id="tabs-m1">
+              <button class="tab-btn active" data-module="m1" data-tab="materi">
+                Materi
+              </button>
+              <button class="tab-btn" data-module="m1" data-tab="pilgan">
+                Soal Pilihan Ganda
+              </button>
+              <button class="tab-btn" data-module="m1" data-tab="interaktif">
+                Soal Interaktif
+              </button>
+            </div>
+
+            <!-- --- MATERI --- -->
+            <div class="tab-pane active" id="m1-materi">
+              <div class="video-card">
+                <div class="video-card-header">
+                  <div class="video-icon">
+                    <svg width="14" height="14" viewBox="0 0 24 24">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                  <span class="v-title">Video Penjelasan</span>
+                  <span class="v-sub">Pengertian Jaringan Komputer</span>
+                </div>
+                <div class="video-wrapper">
+                  <iframe
+                    src="https://www.youtube.com/embed/YO2XfObTB7E"
+                    title="Pengertian Jaringan Komputer"
+                    allow="
+                      accelerometer;
+                      autoplay;
+                      clipboard-write;
+                      encrypted-media;
+                      gyroscope;
+                      picture-in-picture;
+                    "
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Definisi Jaringan Komputer</h3>
+                <p>
+                  <span class="key-term">Jaringan komputer</span> adalah sebuah
+                  sistem yang menghubungkan dua atau lebih perangkat komputasi —
+                  seperti komputer, server, smartphone, tablet, dan printer —
+                  melalui media transmisi tertentu (kabel maupun nirkabel),
+                  sehingga perangkat-perangkat tersebut dapat saling
+                  berkomunikasi dan berbagi sumber daya.
+                </p>
+                <p>
+                  Koneksi antar perangkat diatur oleh sekumpulan aturan yang
+                  disebut <span class="key-term">protokol</span>. Protokol yang
+                  paling umum digunakan saat ini adalah
+                  <span class="key-term">TCP/IP</span> (Transmission Control
+                  Protocol / Internet Protocol), yang menjadi fondasi komunikasi
+                  di seluruh internet modern.
+                </p>
+                <p>
+                  Tanpa jaringan, setiap komputer harus bekerja secara mandiri
+                  (<em>standalone</em>). Dengan jaringan, komputer-komputer
+                  tersebut dapat bekerja bersama secara lebih efisien dan
+                  produktif.
+                </p>
+              </div>
+
+              <div class="card">
+                <h3>Sejarah Singkat Jaringan Komputer</h3>
+                <p>
+                  Jaringan komputer pertama kali dikembangkan pada akhir 1960-an
+                  oleh Departemen Pertahanan Amerika Serikat melalui proyek yang
+                  bernama <span class="key-term">ARPANET</span> (Advanced
+                  Research Projects Agency Network). ARPANET pertama kali
+                  berhasil menghubungkan empat universitas di Amerika pada tahun
+                  1969.
+                </p>
+                <p>
+                  Dari ARPANET inilah teknologi internet berkembang pesat. Pada
+                  tahun 1983, <span class="key-term">TCP/IP</span> mulai
+                  distandarisasi. Era 1990-an menjadi titik balik dengan
+                  diperkenalkannya World Wide Web (WWW) oleh Tim Berners-Lee,
+                  membuat internet tersebar ke seluruh dunia hingga menjadi
+                  infrastruktur komunikasi global seperti sekarang.
+                </p>
+              </div>
+
+              <div class="card">
+                <h3>Komponen Dasar Jaringan</h3>
+                <ul class="def-list">
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>Perangkat (Host)</strong> — Komputer, server,
+                      smartphone, atau perangkat lain yang terhubung dalam
+                      jaringan.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong
+                        ><span class="key-term">Media Transmisi</span></strong
+                      >
+                      — Jalur pengiriman data, bisa berupa kabel (UTP, fiber
+                      optik) atau nirkabel (gelombang radio/WiFi).</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>Perangkat Jaringan</strong> — Router, switch,
+                      hub, dan access point yang mengatur lalu lintas
+                      data.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong><span class="key-term">Protokol</span></strong> —
+                      Aturan yang disepakati oleh semua perangkat untuk
+                      memastikan komunikasi berjalan lancar.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>Sistem Operasi Jaringan</strong> — Perangkat
+                      lunak yang mengelola jaringan, seperti Windows Server atau
+                      Linux.</span
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card">
+                <h3>Manfaat Jaringan Komputer</h3>
+                <ul class="def-list">
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>Berbagi data</strong> — File, dokumen, dan
+                      database dapat diakses bersama dari berbagai perangkat
+                      tanpa perlu menyalin secara manual.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>Berbagi sumber daya</strong> — Satu printer,
+                      scanner, atau koneksi internet dapat digunakan bersama
+                      oleh banyak pengguna secara bersamaan.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>Komunikasi efisien</strong> — Email, pesan
+                      instan, video conference, dan voice call antar pengguna
+                      dimungkinkan dalam jaringan.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>Efisiensi biaya</strong> — Mengurangi kebutuhan
+                      perangkat keras duplikat di setiap workstation sehingga
+                      menghemat pengeluaran.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>Keamanan dan backup terpusat</strong> — Data
+                      dapat dilindungi dan di-backup secara terpusat melalui
+                      server administrator.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>Skalabilitas</strong> — Jaringan dapat diperluas
+                      dengan mudah sesuai pertumbuhan kebutuhan organisasi atau
+                      institusi.</span
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <div class="fact-card">
+                <div class="fact-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h4>Tahukah Kamu?</h4>
+                  <p>
+                    Internet yang kita gunakan sehari-hari adalah jaringan
+                    terbesar di dunia — sebuah jaringan dari jaringan-jaringan
+                    kecil yang saling terhubung secara global. Saat ini
+                    diperkirakan lebih dari 5 miliar orang menggunakan internet
+                    setiap harinya.
+                  </p>
+                </div>
+              </div>
+
+              <div class="nav-buttons">
+                <button class="btn btn-secondary" disabled>Sebelumnya</button>
+                <button class="btn btn-primary" data-goto="m2">
+                  Materi Berikutnya
+                </button>
+              </div>
+            </div>
+
+            <!-- --- SOAL PILIHAN GANDA --- -->
+            <div class="tab-pane" id="m1-pilgan">
+              <div id="quiz-m1-container"></div>
+            </div>
+
+            <!-- --- SOAL INTERAKTIF --- -->
+            <div class="tab-pane" id="m1-interaktif">
+              <div id="game-m1-container"></div>
+            </div>
+          </section>
+
+          <!-- ========================================
+           MODUL 2 — PERANGKAT JARINGAN
+      ======================================== -->
+          <section class="section" id="m2">
+            <div class="page-hero">
+              <div class="tag">Modul 02 · TP 6.1 &amp; 6.3</div>
+              <h2>Perangkat Jaringan &amp; Fungsinya</h2>
+              <p>
+                Mengidentifikasi perangkat keras jaringan (Router, Switch,
+                Modem, Access Point, Fiber Optik) beserta fungsinya — relevan
+                dengan <strong>TP 6.1</strong> (Networking Service) dan
+                <strong>TP 6.3</strong> (Sistem Optik &amp; WLAN).
+              </p>
+            </div>
+
+            <div class="module-tabs" id="tabs-m2">
+              <button class="tab-btn active" data-module="m2" data-tab="materi">
+                Materi
+              </button>
+              <button class="tab-btn" data-module="m2" data-tab="pilgan">
+                Soal Pilihan Ganda
+              </button>
+              <button class="tab-btn" data-module="m2" data-tab="interaktif">
+                Soal Interaktif
+              </button>
+            </div>
+
+            <!-- --- MATERI --- -->
+            <div class="tab-pane active" id="m2-materi">
+              <div class="video-card">
+                <div class="video-card-header">
+                  <div class="video-icon">
+                    <svg width="14" height="14" viewBox="0 0 24 24">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                  <span class="v-title">Video Penjelasan</span>
+                  <span class="v-sub">Perangkat-perangkat Jaringan</span>
+                </div>
+                <div class="video-wrapper">
+                  <iframe
+                    src="https://www.youtube.com/embed/N2CNS1N9gZo"
+                    title="Perangkat Jaringan"
+                    allow="
+                      accelerometer;
+                      autoplay;
+                      clipboard-write;
+                      encrypted-media;
+                      gyroscope;
+                      picture-in-picture;
+                    "
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Perangkat Aktif Jaringan</h3>
+                <ul class="def-list">
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong><span class="key-term">Router</span></strong> —
+                      Menghubungkan dua atau lebih jaringan yang berbeda dan
+                      menentukan rute terbaik untuk pengiriman data. Router
+                      adalah <em>gateway</em> utama antara jaringan lokal dan
+                      internet.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong><span class="key-term">Switch</span></strong> —
+                      Menghubungkan perangkat-perangkat dalam satu jaringan
+                      lokal (LAN). Switch lebih cerdas dari hub karena hanya
+                      meneruskan data ke perangkat tujuan saja berdasarkan MAC
+                      address.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong><span class="key-term">Hub</span></strong> —
+                      Perangkat penghubung sederhana yang meneruskan data ke
+                      semua port. Kini jarang digunakan karena tidak efisien
+                      dibandingkan switch.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong
+                        ><span class="key-term">Access Point</span></strong
+                      >
+                      — Menyediakan koneksi nirkabel (Wi-Fi) sehingga perangkat
+                      seperti laptop dan smartphone dapat bergabung ke jaringan
+                      tanpa kabel fisik.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong><span class="key-term">Modem</span></strong> —
+                      Singkatan dari <em>Modulator-Demodulator</em>. Mengubah
+                      sinyal digital dari komputer menjadi sinyal analog untuk
+                      ditransmisikan melalui jalur telepon atau kabel, dan
+                      sebaliknya.</span
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card">
+                <h3>Perangkat Antarmuka dan Media Transmisi</h3>
+                <ul class="def-list">
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong
+                        ><span class="key-term"
+                          >NIC (Network Interface Card)</span
+                        ></strong
+                      >
+                      — Kartu jaringan yang terpasang di dalam komputer sebagai
+                      antarmuka antara komputer dan jaringan. Bisa berupa kartu
+                      fisik atau terintegrasi di motherboard.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong><span class="key-term">Kabel UTP</span></strong>
+                      — Unshielded Twisted Pair, jenis kabel tembaga paling umum
+                      di LAN. Tersedia dalam beberapa kategori (Cat5e, Cat6,
+                      Cat6A) dengan kecepatan yang berbeda.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong
+                        ><span class="key-term">Kabel Fiber Optik</span></strong
+                      >
+                      — Menggunakan cahaya untuk mentransmisikan data. Kecepatan
+                      sangat tinggi dan tidak terpengaruh interferensi
+                      elektromagnetik. Ideal untuk koneksi jarak jauh.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>Konektor RJ-45</strong> — Konektor standar untuk
+                      kabel UTP yang digunakan untuk menghubungkan kabel ke
+                      perangkat jaringan seperti switch, router, dan NIC.</span
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card">
+                <h3>Perbandingan Switch vs Hub</h3>
+                <table class="summary-table">
+                  <thead>
+                    <tr>
+                      <th>Aspek</th>
+                      <th>Switch</th>
+                      <th>Hub</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Pengiriman data</td>
+                      <td>Ke perangkat tujuan saja</td>
+                      <td>Ke semua port (broadcast)</td>
+                    </tr>
+                    <tr>
+                      <td>Kecerdasan</td>
+                      <td>Mengenal MAC Address</td>
+                      <td>Tidak mengenal address</td>
+                    </tr>
+                    <tr>
+                      <td>Efisiensi bandwidth</td>
+                      <td>Tinggi</td>
+                      <td>Rendah (banyak tabrakan data)</td>
+                    </tr>
+                    <tr>
+                      <td>Harga</td>
+                      <td>Lebih mahal</td>
+                      <td>Lebih murah</td>
+                    </tr>
+                    <tr>
+                      <td>Penggunaan saat ini</td>
+                      <td>Sangat umum</td>
+                      <td>Sudah jarang digunakan</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card">
+                <h3>Perbandingan Kabel UTP vs Fiber Optik</h3>
+                <table class="summary-table">
+                  <thead>
+                    <tr>
+                      <th>Aspek</th>
+                      <th>Kabel UTP</th>
+                      <th>Fiber Optik</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Media transmisi</td>
+                      <td>Sinyal listrik</td>
+                      <td>Cahaya (laser/LED)</td>
+                    </tr>
+                    <tr>
+                      <td>Kecepatan maksimal</td>
+                      <td>Hingga 10 Gbps</td>
+                      <td>Ratusan Gbps</td>
+                    </tr>
+                    <tr>
+                      <td>Jarak maksimal</td>
+                      <td>~100 meter</td>
+                      <td>Puluhan kilometer</td>
+                    </tr>
+                    <tr>
+                      <td>Interferensi</td>
+                      <td>Rentan terhadap EMI</td>
+                      <td>Kebal interferensi</td>
+                    </tr>
+                    <tr>
+                      <td>Harga</td>
+                      <td>Terjangkau</td>
+                      <td>Lebih mahal</td>
+                    </tr>
+                    <tr>
+                      <td>Penggunaan umum</td>
+                      <td>LAN dalam gedung</td>
+                      <td>Backbone, ISP, antar gedung</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="fact-card">
+                <div class="fact-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h4>Tahukah Kamu?</h4>
+                  <p>
+                    Kabel fiber optik dapat mengirimkan data dengan kecepatan
+                    hingga ratusan Gbps dalam jarak puluhan kilometer. Sebagian
+                    besar infrastruktur internet backbone dunia — termasuk kabel
+                    bawah laut yang menghubungkan antar benua — menggunakan
+                    teknologi fiber optik.
+                  </p>
+                </div>
+              </div>
+
+              <div class="nav-buttons">
+                <button class="btn btn-secondary" data-goto="m1">
+                  Sebelumnya
+                </button>
+                <button class="btn btn-primary" data-goto="m3">
+                  Materi Berikutnya
+                </button>
+              </div>
+            </div>
+
+            <!-- --- SOAL PILIHAN GANDA --- -->
+            <div class="tab-pane" id="m2-pilgan">
+              <div id="quiz-m2-container"></div>
+            </div>
+
+            <!-- --- SOAL INTERAKTIF --- -->
+            <div class="tab-pane" id="m2-interaktif">
+              <div id="game-m2-container"></div>
+            </div>
+          </section>
+
+          <!-- ========================================
+           MODUL 3 — TOPOLOGI JARINGAN
+      ======================================== -->
+          <section class="section" id="m3">
+            <div class="page-hero">
+              <div class="tag">Modul 03 · TP 6.1</div>
+              <h2>Topologi Jaringan &amp; Karakteristiknya</h2>
+              <p>
+                Membandingkan berbagai topologi jaringan (Bus, Star, Ring, Mesh,
+                Tree, Hybrid) beserta kelebihan dan kekurangannya — relevan
+                dengan <strong>TP 6.1</strong>: prinsip dasar sistem jaringan
+                telekomunikasi.
+              </p>
+            </div>
+
+            <div class="module-tabs" id="tabs-m3">
+              <button class="tab-btn active" data-module="m3" data-tab="materi">
+                Materi
+              </button>
+              <button class="tab-btn" data-module="m3" data-tab="pilgan">
+                Soal Pilihan Ganda
+              </button>
+              <button class="tab-btn" data-module="m3" data-tab="interaktif">
+                Soal Interaktif
+              </button>
+            </div>
+
+            <!-- --- MATERI --- -->
+            <div class="tab-pane active" id="m3-materi">
+              <div class="video-card">
+                <div class="video-card-header">
+                  <div class="video-icon">
+                    <svg width="14" height="14" viewBox="0 0 24 24">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                  <span class="v-title">Video Penjelasan</span>
+                  <span class="v-sub">Topologi Jaringan Komputer</span>
+                </div>
+                <div class="video-wrapper">
+                  <iframe
+                    src="https://www.youtube.com/embed/P2LaZvjU0b0"
+                    title="Topologi Jaringan"
+                    allow="
+                      accelerometer;
+                      autoplay;
+                      clipboard-write;
+                      encrypted-media;
+                      gyroscope;
+                      picture-in-picture;
+                    "
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Pengertian Topologi Jaringan</h3>
+                <p>
+                  <span class="key-term">Topologi jaringan</span> adalah cara
+                  atau pola penataan fisik maupun logis yang menggambarkan
+                  bagaimana perangkat-perangkat dalam sebuah jaringan saling
+                  terhubung satu sama lain. Topologi memengaruhi performa, biaya
+                  instalasi, kemudahan pengelolaan, dan tingkat keandalan
+                  jaringan.
+                </p>
+                <p>
+                  Terdapat dua jenis topologi:
+                  <strong>topologi fisik</strong> (bagaimana kabel dan perangkat
+                  diatur secara nyata/fisik) dan
+                  <strong>topologi logis</strong> (bagaimana data mengalir dalam
+                  jaringan tersebut).
+                </p>
+              </div>
+
+              <div class="card">
+                <h3>Macam-macam Topologi Jaringan</h3>
+                <div class="topo-grid">
+                  <div class="topo-item">
+                    <strong><span class="key-term">Topologi Bus</span></strong>
+                    <p>
+                      Semua perangkat terhubung ke satu kabel utama (backbone).
+                      Data dikirim ke seluruh jaringan dan hanya perangkat
+                      tujuan yang memprosesnya.
+                    </p>
+                    <div class="pros-cons">
+                      <span class="pro"
+                        >+ Biaya instalasi rendah, mudah dipasang</span
+                      >
+                      <span class="con"
+                        >- Jika backbone putus, seluruh jaringan mati</span
+                      >
+                    </div>
+                  </div>
+                  <div class="topo-item">
+                    <strong><span class="key-term">Topologi Star</span></strong>
+                    <p>
+                      Setiap perangkat terhubung ke satu titik pusat
+                      (switch/hub). Paling umum digunakan saat ini karena mudah
+                      dikelola dan dikembangkan.
+                    </p>
+                    <div class="pros-cons">
+                      <span class="pro"
+                        >+ Kerusakan satu kabel tidak memengaruhi lainnya</span
+                      >
+                      <span class="con"
+                        >- Jika switch pusat mati, seluruh jaringan
+                        terganggu</span
+                      >
+                    </div>
+                  </div>
+                  <div class="topo-item">
+                    <strong><span class="key-term">Topologi Ring</span></strong>
+                    <p>
+                      Perangkat membentuk lingkaran; data mengalir satu arah
+                      dari satu perangkat ke berikutnya secara berurutan.
+                    </p>
+                    <div class="pros-cons">
+                      <span class="pro"
+                        >+ Performa konsisten, tidak ada tabrakan data</span
+                      >
+                      <span class="con"
+                        >- Kerusakan satu node mengganggu seluruh jaringan</span
+                      >
+                    </div>
+                  </div>
+                  <div class="topo-item">
+                    <strong><span class="key-term">Topologi Mesh</span></strong>
+                    <p>
+                      Setiap perangkat terhubung langsung ke setiap perangkat
+                      lain. Sangat andal karena banyak jalur alternatif
+                      tersedia.
+                    </p>
+                    <div class="pros-cons">
+                      <span class="pro"
+                        >+ Keandalan dan redundansi sangat tinggi</span
+                      >
+                      <span class="con"
+                        >- Biaya kabel sangat mahal untuk jaringan besar</span
+                      >
+                    </div>
+                  </div>
+                  <div class="topo-item">
+                    <strong><span class="key-term">Topologi Tree</span></strong>
+                    <p>
+                      Kombinasi topologi star yang tersusun secara hierarkis
+                      seperti pohon. Cocok untuk jaringan berskala besar dan
+                      bertingkat.
+                    </p>
+                    <div class="pros-cons">
+                      <span class="pro">+ Mudah diperluas (scalable)</span>
+                      <span class="con"
+                        >- Jika node induk gagal, seluruh cabang terputus</span
+                      >
+                    </div>
+                  </div>
+                  <div class="topo-item">
+                    <strong
+                      ><span class="key-term">Topologi Hybrid</span></strong
+                    >
+                    <p>
+                      Gabungan dari dua atau lebih jenis topologi yang
+                      disesuaikan dengan kebutuhan spesifik suatu jaringan.
+                    </p>
+                    <div class="pros-cons">
+                      <span class="pro"
+                        >+ Fleksibel, bisa disesuaikan kebutuhan</span
+                      >
+                      <span class="con"
+                        >- Desain dan pengelolaan lebih kompleks</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Perbandingan Topologi</h3>
+                <table class="summary-table">
+                  <thead>
+                    <tr>
+                      <th>Topologi</th>
+                      <th>Biaya</th>
+                      <th>Keandalan</th>
+                      <th>Penggunaan Umum</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Bus</td>
+                      <td>Rendah</td>
+                      <td>Rendah</td>
+                      <td>Jaringan kecil lama</td>
+                    </tr>
+                    <tr>
+                      <td>Star</td>
+                      <td>Sedang</td>
+                      <td>Sedang–Tinggi</td>
+                      <td>LAN perkantoran/sekolah</td>
+                    </tr>
+                    <tr>
+                      <td>Ring</td>
+                      <td>Sedang</td>
+                      <td>Sedang</td>
+                      <td>Token Ring (era lama)</td>
+                    </tr>
+                    <tr>
+                      <td>Mesh</td>
+                      <td>Sangat Tinggi</td>
+                      <td>Sangat Tinggi</td>
+                      <td>Jaringan kritis, militer</td>
+                    </tr>
+                    <tr>
+                      <td>Tree</td>
+                      <td>Sedang–Tinggi</td>
+                      <td>Sedang</td>
+                      <td>Jaringan perusahaan besar</td>
+                    </tr>
+                    <tr>
+                      <td>Hybrid</td>
+                      <td>Bervariasi</td>
+                      <td>Tinggi</td>
+                      <td>Jaringan enterprise</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="nav-buttons">
+                <button class="btn btn-secondary" data-goto="m2">
+                  Sebelumnya
+                </button>
+                <button class="btn btn-primary" data-goto="m4">
+                  Materi Berikutnya
+                </button>
+              </div>
+            </div>
+
+            <!-- --- SOAL PILIHAN GANDA --- -->
+            <div class="tab-pane" id="m3-pilgan">
+              <div id="quiz-m3-container"></div>
+            </div>
+
+            <!-- --- SOAL INTERAKTIF --- -->
+            <div class="tab-pane" id="m3-interaktif">
+              <div id="game-m3-container"></div>
+            </div>
+          </section>
+
+          <!-- ========================================
+           MODUL 4 — JENIS-JENIS JARINGAN
+      ======================================== -->
+          <section class="section" id="m4">
+            <div class="page-hero">
+              <div class="tag">Modul 04 · TP 6.1 &amp; 6.3</div>
+              <h2>Jenis-jenis Jaringan (LAN, MAN, WAN, WLAN)</h2>
+              <p>
+                Mengklasifikasikan jaringan berdasarkan jangkauan area (PAN,
+                LAN, MAN, WAN) dan media transmisi (kabel/nirkabel/WLAN) —
+                relevan dengan <strong>TP 6.1</strong> dan
+                <strong>TP 6.3</strong> (Sistem WLAN).
+              </p>
+            </div>
+
+            <div class="module-tabs" id="tabs-m4">
+              <button class="tab-btn active" data-module="m4" data-tab="materi">
+                Materi
+              </button>
+              <button class="tab-btn" data-module="m4" data-tab="pilgan">
+                Soal Pilihan Ganda
+              </button>
+              <button class="tab-btn" data-module="m4" data-tab="interaktif">
+                Soal Interaktif
+              </button>
+            </div>
+
+            <!-- --- MATERI --- -->
+            <div class="tab-pane active" id="m4-materi">
+              <div class="video-card">
+                <div class="video-card-header">
+                  <div class="video-icon">
+                    <svg width="14" height="14" viewBox="0 0 24 24">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                  <span class="v-title">Video Penjelasan</span>
+                  <span class="v-sub">Jenis-jenis Jaringan Komputer</span>
+                </div>
+                <div class="video-wrapper">
+                  <iframe
+                    src="https://www.youtube.com/embed/YQ2IN7jEhV0"
+                    title="Jenis Jaringan"
+                    allow="
+                      accelerometer;
+                      autoplay;
+                      clipboard-write;
+                      encrypted-media;
+                      gyroscope;
+                      picture-in-picture;
+                    "
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Klasifikasi Berdasarkan Jangkauan Area</h3>
+                <ul class="def-list">
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong
+                        ><span class="key-term"
+                          >PAN (Personal Area Network)</span
+                        ></strong
+                      >
+                      — Jangkauan sangat kecil, sekitar 1–10 meter, dirancang
+                      untuk perangkat pribadi di sekitar seseorang. Contoh:
+                      koneksi Bluetooth antara smartphone dan headset, atau
+                      transfer data via USB.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong
+                        ><span class="key-term"
+                          >LAN (Local Area Network)</span
+                        ></strong
+                      >
+                      — Jangkauan terbatas dalam satu gedung atau area tertentu
+                      seperti sekolah, kantor, atau rumah. Kecepatan transfer
+                      data tinggi (100 Mbps – 10 Gbps). Contoh: jaringan
+                      laboratorium komputer sekolah.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong
+                        ><span class="key-term"
+                          >MAN (Metropolitan Area Network)</span
+                        ></strong
+                      >
+                      — Jangkauan mencakup satu kota atau kawasan metropolitan,
+                      menghubungkan beberapa LAN yang berjauhan. Contoh:
+                      jaringan antar kantor cabang bank dalam satu kota, atau
+                      jaringan TV kabel kota.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong
+                        ><span class="key-term"
+                          >WAN (Wide Area Network)</span
+                        ></strong
+                      >
+                      — Jangkauan sangat luas, mencakup antar kota, antar
+                      negara, hingga antar benua. Menggunakan infrastruktur
+                      telekomunikasi (kabel bawah laut, satelit). Internet
+                      adalah WAN terbesar di dunia.</span
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <div class="info-grid">
+                <div class="info-item">
+                  <div class="label">PAN</div>
+                  <div class="value" style="font-size: 13px">
+                    Dalam ruangan (1–10 m)
+                  </div>
+                </div>
+                <div class="info-item">
+                  <div class="label">LAN</div>
+                  <div class="value" style="font-size: 13px">
+                    Dalam gedung / kampus
+                  </div>
+                </div>
+                <div class="info-item">
+                  <div class="label">MAN</div>
+                  <div class="value" style="font-size: 13px">
+                    Dalam satu kota
+                  </div>
+                </div>
+                <div class="info-item">
+                  <div class="label">WAN</div>
+                  <div class="value" style="font-size: 13px">
+                    Antar kota / negara / benua
+                  </div>
+                </div>
+              </div>
+
+              <div class="card">
+                <h3>Perbandingan Lengkap Jenis Jaringan</h3>
+                <table class="summary-table">
+                  <thead>
+                    <tr>
+                      <th>Jenis</th>
+                      <th>Jangkauan</th>
+                      <th>Kecepatan</th>
+                      <th>Contoh</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>PAN</td>
+                      <td>1–10 meter</td>
+                      <td>Hingga 3 Mbps</td>
+                      <td>Bluetooth, Infrared, USB</td>
+                    </tr>
+                    <tr>
+                      <td>LAN</td>
+                      <td>100 m – 1 km</td>
+                      <td>100 Mbps – 10 Gbps</td>
+                      <td>Jaringan lab sekolah, kantor</td>
+                    </tr>
+                    <tr>
+                      <td>MAN</td>
+                      <td>5 – 50 km</td>
+                      <td>10 Mbps – 1 Gbps</td>
+                      <td>Jaringan antar kampus, ISP kota</td>
+                    </tr>
+                    <tr>
+                      <td>WAN</td>
+                      <td>Ribuan km</td>
+                      <td>Bervariasi</td>
+                      <td>Internet, jaringan multinasional</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="card">
+                <h3>Jaringan Nirkabel (Wireless)</h3>
+                <p>
+                  Selain klasifikasi berdasarkan jangkauan, jaringan juga dapat
+                  dibedakan berdasarkan media transmisi yang digunakan. Jaringan
+                  nirkabel menggunakan gelombang radio sebagai media transmisi,
+                  sehingga tidak memerlukan kabel fisik.
+                </p>
+                <ul class="def-list">
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>WLAN (Wireless LAN)</strong> — Jaringan lokal
+                      menggunakan teknologi Wi-Fi (IEEE 802.11). Contoh: hotspot
+                      di sekolah, cafe, atau pusat perbelanjaan.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>WMAN (Wireless MAN)</strong> — Jaringan
+                      metropolitan tanpa kabel. Contoh: teknologi WiMAX yang
+                      digunakan untuk akses internet di area perkotaan yang
+                      luas.</span
+                    >
+                  </li>
+                  <li>
+                    <span class="dot"></span
+                    ><span
+                      ><strong>WWAN (Wireless WAN)</strong> — Jaringan luas
+                      nirkabel menggunakan jaringan seluler (3G, 4G LTE, 5G).
+                      Contoh: internet mobile pada smartphone yang bisa
+                      digunakan dari mana saja.</span
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <div class="fact-card">
+                <div class="fact-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"
+                    />
+                  </svg>
+                </div>
+                <div>
+                  <h4>Tahukah Kamu?</h4>
+                  <p>
+                    Terdapat lebih dari 400 kabel bawah laut yang membentang di
+                    seluruh samudra dan membawa sekitar 99% dari semua data
+                    internet internasional. Kabel-kabel ini adalah tulang
+                    punggung WAN global yang menghubungkan benua-benua di
+                    seluruh dunia dengan panjang total lebih dari 1,3 juta
+                    kilometer.
+                  </p>
+                </div>
+              </div>
+
+              <div class="nav-buttons">
+                <button class="btn btn-secondary" data-goto="m3">
+                  Sebelumnya
+                </button>
+                <button class="btn btn-primary" data-goto="home">
+                  Kembali ke Beranda
+                </button>
+              </div>
+            </div>
+
+            <!-- --- SOAL PILIHAN GANDA --- -->
+            <div class="tab-pane" id="m4-pilgan">
+              <div id="quiz-m4-container"></div>
+            </div>
+
+            <!-- --- SOAL INTERAKTIF --- -->
+            <div class="tab-pane" id="m4-interaktif">
+              <div id="game-m4-container"></div>
+            </div>
+          </section>
+        </div>
+        <!-- /content -->
+      </div>
+      <!-- /main -->
+    </div>
+    <!-- /layout -->
+
+    <script src="app.js"></script>
+  </body>
+</html>
