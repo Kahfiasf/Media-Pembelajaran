@@ -32,6 +32,10 @@
   --red-light: #fef2f2;
   --yellow-light: #fefce8;
 
+  /* Typography */
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-heading: "Playfair Display", Georgia, serif;
+
   /* Layout */
   --sidebar-w: 256px;
   --topbar-h: 56px;
@@ -45,9 +49,9 @@ html {
 }
 
 body {
-  font-family: "Inter", system-ui, sans-serif;
-  font-size: 14px;
-  line-height: 1.65;
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.7;
   background: var(--bg);
   color: var(--text-1);
   min-height: 100vh;
@@ -84,7 +88,7 @@ body {
 
 .brand-badge {
   display: inline-block;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -96,14 +100,15 @@ body {
 }
 
 .sidebar-brand h1 {
-  font-size: 15px;
+  font-family: var(--font-heading);
+  font-size: 17px;
   font-weight: 700;
   color: #fff;
-  line-height: 1.35;
+  line-height: 1.3;
 }
 
 .sidebar-brand p {
-  font-size: 11.5px;
+  font-size: 13px;
   color: var(--text-3);
   margin-top: 3px;
 }
@@ -114,7 +119,7 @@ body {
 }
 
 .nav-label {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -129,7 +134,7 @@ body {
   padding: 9px 10px;
   border-radius: 8px;
   color: rgba(255, 255, 255, 0.65);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   transition:
     background 0.12s,
@@ -208,7 +213,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 7px;
   color: rgba(255, 255, 255, 0.65);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 500;
   cursor: pointer;
   transition: all 0.12s;
@@ -255,12 +260,13 @@ body {
 
 /* Typographic hierarchy — Topbar */
 .topbar-title {
-  font-size: 15px;
+  font-family: var(--font-heading);
+  font-size: 16px;
   font-weight: 700;
   color: var(--text-1);
 }
 .topbar-sub {
-  font-size: 11.5px;
+  font-size: 13px;
   color: var(--text-3);
   margin-top: 1px;
 }
@@ -284,7 +290,7 @@ body {
   transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
 }
 .progress-text {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   color: var(--accent);
   min-width: 32px;
@@ -363,7 +369,7 @@ body {
 
 .page-hero .tag {
   display: inline-block;
-  font-size: 11px; /* Label hierarchy */
+  font-size: 12px; /* Label hierarchy */
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -376,19 +382,21 @@ body {
 
 /* Typographic hierarchy — H1/major title */
 .page-hero h2 {
-  font-size: 28px;
+  font-family: var(--font-heading);
+  font-size: 32px;
   font-weight: 800;
-  line-height: 1.2;
-  margin-bottom: 7px;
+  line-height: 1.15;
+  margin-bottom: 10px;
   color: var(--text-1);
+  letter-spacing: -0.5px;
 }
 
 /* Typographic hierarchy — subtitle/lead */
 .page-hero p {
-  font-size: 14.5px;
+  font-size: 16px;
   color: var(--text-2);
   max-width: 560px;
-  line-height: 1.7;
+  line-height: 1.75;
 }
 
 /* ========================================================
@@ -410,7 +418,7 @@ body {
   border-radius: 7px;
   border: none;
   background: none;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   color: var(--text-2);
   cursor: pointer;
@@ -470,12 +478,12 @@ body {
 
 /* Typographic hierarchy — card label */
 .v-title {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--text-1);
 }
 .v-sub {
-  font-size: 11.5px;
+  font-size: 13px;
   color: var(--text-3);
   margin-left: auto;
 }
@@ -508,7 +516,8 @@ body {
 
 /* Typographic hierarchy — H3 card title */
 .card h3 {
-  font-size: 16px;
+  font-family: var(--font-heading);
+  font-size: 18px;
   font-weight: 700;
   color: var(--text-1);
   margin-bottom: 13px;
@@ -518,9 +527,9 @@ body {
 
 /* Typographic hierarchy — body text */
 .card p {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--text-2);
-  line-height: 1.8;
+  line-height: 1.85;
   margin-bottom: 10px;
 }
 .card p:last-child {
@@ -546,7 +555,7 @@ body {
 }
 
 .info-item .label {
-  font-size: 10.5px; /* smallest label */
+  font-size: 12px; /* smallest label */
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -554,7 +563,7 @@ body {
   margin-bottom: 4px;
 }
 .info-item .value {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--text-1);
 }
@@ -591,17 +600,18 @@ body {
 
 /* Typographic hierarchy — fact label */
 .fact-card h4 {
-  font-size: 11px;
+  font-family: var(--font-heading);
+  font-size: 13px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.05em;
   color: var(--accent);
   margin-bottom: 4px;
 }
 .fact-card p {
-  font-size: 13px;
+  font-size: 14px;
   color: #1e3a8a;
-  line-height: 1.7;
+  line-height: 1.75;
   margin: 0;
 }
 
@@ -612,13 +622,13 @@ body {
   list-style: none;
 }
 .def-list li {
-  padding: 10px 0;
+  padding: 11px 0;
   border-bottom: 1px solid var(--border);
-  font-size: 13.5px;
+  font-size: 15px;
   color: var(--text-2);
   display: flex;
   gap: 11px;
-  line-height: 1.7;
+  line-height: 1.75;
 }
 .def-list li:last-child {
   border-bottom: none;
@@ -638,13 +648,13 @@ body {
 .summary-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 12.5px;
+  font-size: 14px;
 }
 .summary-table th {
   background: var(--bg);
-  padding: 9px 12px;
+  padding: 10px 14px;
   text-align: left;
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -652,10 +662,11 @@ body {
   border-bottom: 2px solid var(--border);
 }
 .summary-table td {
-  padding: 10px 12px;
+  padding: 11px 14px;
   border-bottom: 1px solid var(--border);
   color: var(--text-2);
   vertical-align: top;
+  line-height: 1.65;
 }
 .summary-table tr:last-child td {
   border-bottom: none;
@@ -663,7 +674,7 @@ body {
 .summary-table td:first-child {
   font-weight: 600;
   color: var(--text-1);
-  font-size: 12.5px;
+  font-size: 14px;
 }
 
 /* ========================================================
@@ -693,15 +704,15 @@ body {
 /* Typographic hierarchy — topo title */
 .topo-item strong {
   display: block;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
   color: var(--text-1);
   margin-bottom: 5px;
 }
 .topo-item p {
-  font-size: 12.5px;
+  font-size: 13.5px;
   color: var(--text-2);
-  line-height: 1.6;
+  line-height: 1.65;
   margin: 0;
 }
 .pros-cons {
@@ -711,8 +722,8 @@ body {
   gap: 2px;
 }
 .pros-cons span {
-  font-size: 11.5px;
-  line-height: 1.5;
+  font-size: 13px;
+  line-height: 1.6;
 }
 .pros-cons .pro {
   color: var(--green);
@@ -762,7 +773,7 @@ body {
 }
 
 .module-num {
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -770,23 +781,24 @@ body {
   margin-bottom: 7px;
 }
 .home-module h3 {
-  font-size: 14px; /* Card sub-heading */
+  font-family: var(--font-heading);
+  font-size: 17px; /* Card sub-heading */
   font-weight: 700;
   color: var(--text-1);
   margin-bottom: 5px;
-  line-height: 1.35;
+  line-height: 1.3;
 }
 .home-module p {
-  font-size: 12px;
+  font-size: 13.5px;
   color: var(--text-3);
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 .lock-badge {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--text-3);
   text-transform: uppercase;
@@ -811,7 +823,7 @@ body {
 .btn {
   padding: 10px 22px;
   border-radius: 7px;
-  font-size: 13.5px;
+  font-size: 14.5px;
   font-weight: 600;
   cursor: pointer;
   border: none;
@@ -842,7 +854,7 @@ body {
    RIGHT PANEL — MATERI / THEORY
 ======================================================== */
 .rp-header {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
@@ -865,7 +877,8 @@ body {
 }
 
 .mod-tracker h4 {
-  font-size: 13px;
+  font-family: var(--font-heading);
+  font-size: 16px;
   font-weight: 700;
   color: var(--text-1);
   margin-bottom: 12px;
@@ -877,9 +890,9 @@ body {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 7px 0;
+  padding: 8px 0;
   border-bottom: 1px solid var(--border);
-  font-size: 12.5px;
+  font-size: 14px;
   color: var(--text-2);
 }
 .track-item:last-child {
@@ -908,9 +921,9 @@ body {
   flex: 1;
 }
 .track-badge {
-  font-size: 10px;
+  font-size: 11.5px;
   font-weight: 700;
-  padding: 2px 7px;
+  padding: 2px 8px;
   border-radius: 99px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -939,13 +952,14 @@ body {
 }
 /* Typographic hierarchy — quiz title H2-level */
 .quiz-header h3 {
-  font-size: 19px;
+  font-family: var(--font-heading);
+  font-size: 22px;
   font-weight: 700;
   color: var(--text-1);
   margin-bottom: 5px;
 }
 .quiz-header p {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--text-2);
 }
 
@@ -970,7 +984,7 @@ body {
 }
 
 .question-num {
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -979,11 +993,11 @@ body {
 }
 /* Typographic hierarchy — question text */
 .question-text {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--text-1);
   margin-bottom: 16px;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .options {
@@ -996,11 +1010,11 @@ body {
   display: flex;
   align-items: center;
   gap: 11px;
-  padding: 11px 14px;
+  padding: 12px 15px;
   border: 1.5px solid var(--border);
   border-radius: 8px;
   cursor: pointer;
-  font-size: 13.5px;
+  font-size: 15px;
   color: var(--text-1);
   transition:
     border-color 0.14s,
@@ -1039,7 +1053,7 @@ body {
 
 .question-feedback {
   margin-top: 10px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   display: none;
 }
@@ -1079,14 +1093,15 @@ body {
 
 /* Typographic hierarchy — result score (display / hero number) */
 .result-score {
-  font-size: 56px;
-  font-weight: 800;
+  font-family: var(--font-heading);
+  font-size: 60px;
+  font-weight: 900;
   color: var(--accent);
   line-height: 1;
   margin-bottom: 6px;
 }
 .result-label {
-  font-size: 15px;
+  font-size: 16px;
   color: var(--text-2);
   margin-bottom: 16px;
 }
@@ -1094,7 +1109,7 @@ body {
   display: inline-block;
   padding: 5px 18px;
   border-radius: 99px;
-  font-size: 12.5px;
+  font-size: 14px;
   font-weight: 700;
   margin-bottom: 14px;
 }
@@ -1109,9 +1124,9 @@ body {
   border: 1px solid #fecaca;
 }
 .result-note {
-  font-size: 13px;
+  font-size: 14px;
   color: var(--text-2);
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
 /* ========================================================
@@ -1121,11 +1136,11 @@ body {
   background: var(--yellow-light);
   border: 1px solid #fde68a;
   border-radius: var(--radius);
-  padding: 13px 18px;
+  padding: 14px 20px;
   margin-bottom: 18px;
-  font-size: 13px;
+  font-size: 14px;
   color: #92400e;
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
 .essay-card {
@@ -1137,7 +1152,7 @@ body {
   box-shadow: var(--shadow-sm);
 }
 .essay-card .q-num {
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
@@ -1146,26 +1161,26 @@ body {
 }
 /* Typographic hierarchy — essay question text */
 .essay-card .q-text {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--text-1);
   margin-bottom: 13px;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 .essay-card textarea {
   width: 100%;
   border: 1.5px solid var(--border);
   border-radius: 8px;
-  padding: 11px 13px;
-  font-size: 13.5px;
+  padding: 12px 14px;
+  font-size: 15px;
   font-family: inherit;
   color: var(--text-1);
   resize: vertical;
-  min-height: 90px;
+  min-height: 100px;
   transition: border-color 0.14s;
   background: var(--bg);
-  line-height: 1.65;
+  line-height: 1.7;
 }
 .essay-card textarea:focus {
   outline: none;
@@ -1173,7 +1188,7 @@ body {
   background: #fff;
 }
 .essay-card .hint {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--text-3);
   margin-top: 7px;
   font-style: italic;
@@ -1226,7 +1241,7 @@ body {
   color: #fff;
   padding: 12px 20px;
   border-radius: 9px;
-  font-size: 13.5px;
+  font-size: 14.5px;
   font-weight: 500;
   box-shadow: var(--shadow-md);
   opacity: 0;
@@ -1253,14 +1268,14 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.07em;
   text-transform: uppercase;
   color: #fff;
   background: var(--accent);
   border-radius: 4px;
-  padding: 2px 7px;
+  padding: 2px 8px;
   margin-right: 8px;
   vertical-align: middle;
   line-height: 1.6;
@@ -1278,7 +1293,7 @@ body {
 .cp-ref {
   display: inline-block;
   margin-top: 12px;
-  font-size: 11.5px;
+  font-size: 13px;
   color: var(--text-3);
   background: var(--bg);
   border: 1px solid var(--border);
@@ -1292,11 +1307,11 @@ body {
   background: var(--accent-light);
   border: 1px solid #b3d4fb;
   border-radius: 7px;
-  padding: 10px 14px;
-  font-size: 13px;
+  padding: 12px 16px;
+  font-size: 14px;
   color: #1e3a8a;
   margin-bottom: 16px;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 /* ATP list items — active vs inactive */
@@ -1310,7 +1325,7 @@ body {
   align-items: center;
   justify-content: center;
   min-width: 52px;
-  font-size: 10.5px;
+  font-size: 11.5px;
   font-weight: 800;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -1325,7 +1340,7 @@ body {
 /* module ref badge — inactive/greyed */
 .tp-mod-off {
   display: inline-block;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--text-3);
   background: var(--bg);
@@ -1348,7 +1363,7 @@ body {
   align-items: center;
   justify-content: center;
   min-width: 52px;
-  font-size: 10.5px;
+  font-size: 11.5px;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1362,7 +1377,7 @@ body {
 
 .tp-mod {
   display: inline-block;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--accent);
   background: var(--accent-light);
@@ -1374,10 +1389,10 @@ body {
 
 .tp-desc {
   display: block;
-  font-size: 12.5px;
+  font-size: 14px;
   color: var(--text-3);
   margin-top: 4px;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 /* Kesesuaian grid */
@@ -1417,16 +1432,16 @@ body {
 }
 
 .align-title {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--text-1);
   margin-bottom: 2px;
 }
 
 .align-sub {
-  font-size: 11.5px;
+  font-size: 13px;
   color: var(--text-3);
-  line-height: 1.4;
+  line-height: 1.5;
 }
 
 /* ========================================================
@@ -1468,7 +1483,7 @@ body {
     padding: 0 16px;
   }
   .page-hero h2 {
-    font-size: 22px;
+    font-size: 24px;
   }
 }
 
@@ -1497,7 +1512,7 @@ body {
 }
 .ms-title {
   flex: 1 1 100%;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -1507,13 +1522,13 @@ body {
   display: flex;
   align-items: center;
   gap: 9px;
-  padding: 8px 12px;
+  padding: 9px 13px;
   border: 1.5px solid var(--border);
   border-radius: 8px;
   background: var(--surface-2);
   cursor: pointer;
   font-family: inherit;
-  font-size: 12.5px;
+  font-size: 14px;
   color: var(--text-1);
   text-align: left;
   transition:
@@ -1549,7 +1564,7 @@ body {
 }
 .ms-state {
   color: var(--text-3);
-  font-size: 11.5px;
+  font-size: 13px;
 }
 .ms-item.done .ms-state {
   color: var(--green);
@@ -1557,9 +1572,9 @@ body {
 }
 .ms-note {
   flex: 1 1 240px;
-  font-size: 12.5px;
+  font-size: 14px;
   color: var(--text-2);
-  line-height: 1.55;
+  line-height: 1.65;
 }
 
 /* ========================================================
@@ -1573,7 +1588,7 @@ body {
   background: var(--accent-light);
   color: var(--accent);
   font-weight: 700;
-  font-size: 12px;
+  font-size: 13px;
 }
 .g-type {
   color: var(--accent);
@@ -1582,10 +1597,10 @@ body {
   pointer-events: none;
 }
 .g-hint {
-  font-size: 12px;
+  font-size: 13.5px;
   color: var(--text-3);
   margin-top: 12px;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 .question-feedback.wrong {
   line-height: 1.6;
@@ -1613,13 +1628,13 @@ body {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  padding: 10px 12px;
+  padding: 11px 13px;
   border: 1.5px solid var(--border);
   border-radius: 8px;
   background: var(--surface);
   cursor: pointer;
   font-family: inherit;
-  font-size: 13px;
+  font-size: 14px;
   color: var(--text-1);
   text-align: left;
   line-height: 1.45;
@@ -1662,7 +1677,7 @@ body {
   margin-top: 3px;
   color: var(--accent);
   font-weight: 600;
-  font-size: 11.5px;
+  font-size: 13px;
 }
 
 /* --- mengurutkan --- */
@@ -1676,11 +1691,11 @@ body {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 9px 12px;
+  padding: 10px 13px;
   border: 1.5px solid var(--border);
   border-radius: 8px;
   background: var(--surface);
-  font-size: 13px;
+  font-size: 14px;
 }
 .o-n {
   width: 24px;
@@ -1730,7 +1745,7 @@ body {
   background: var(--surface-2);
 }
 .cls-label {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1743,16 +1758,16 @@ body {
   gap: 8px;
 }
 .cls-empty {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--text-3);
 }
 .chip {
-  padding: 7px 12px;
+  padding: 7px 14px;
   border: 1.5px solid var(--border);
   border-radius: 99px;
   background: var(--surface);
   font-family: inherit;
-  font-size: 12.5px;
+  font-size: 14px;
   color: var(--text-1);
   cursor: pointer;
   transition:
@@ -1792,7 +1807,7 @@ body {
   cursor: pointer;
 }
 .cls-title {
-  font-size: 12.5px;
+  font-size: 14px;
   font-weight: 700;
   color: var(--accent-dark);
   margin-bottom: 8px;
@@ -1839,17 +1854,17 @@ body {
   align-items: center;
   gap: 6px;
   margin-top: 12px;
-  font-size: 11.5px;
+  font-size: 13px;
   color: var(--text-3);
 }
 .bank-chip {
-  padding: 3px 10px;
+  padding: 4px 11px;
   border-radius: 99px;
   background: var(--surface-2);
   border: 1px solid var(--border);
   color: var(--text-2);
   font-weight: 600;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 /* --- benar / salah --- */
@@ -1872,8 +1887,8 @@ body {
 }
 .tf-text {
   flex: 1;
-  font-size: 13px;
-  line-height: 1.5;
+  font-size: 14.5px;
+  line-height: 1.6;
 }
 .tf-btns {
   display: flex;
@@ -1881,13 +1896,13 @@ body {
   flex-shrink: 0;
 }
 .tf-btn {
-  padding: 6px 14px;
+  padding: 7px 15px;
   border: 1.5px solid var(--border);
   border-radius: 99px;
   background: var(--surface-2);
   color: var(--text-2);
   font-family: inherit;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 600;
   cursor: pointer;
 }
@@ -1909,8 +1924,8 @@ body {
     gap: 8px 10px;
   }
   .m-item {
-    font-size: 12px;
-    padding: 8px 9px;
+    font-size: 13.5px;
+    padding: 9px 10px;
   }
   .tf-row {
     flex-direction: column;
