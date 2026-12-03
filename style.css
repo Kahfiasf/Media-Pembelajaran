@@ -82,8 +82,27 @@ body {
 }
 
 .sidebar-brand {
-  padding: 22px 20px 18px;
+  padding: 18px 20px 18px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-prodi-logo {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 7px 10px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.sidebar-prodi-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 50px;
+  object-fit: contain;
 }
 
 .brand-badge {
@@ -229,6 +248,21 @@ body {
 }
 .sound-toggle.off {
   opacity: 0.45;
+}
+
+.sidebar-credit {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.58);
+  text-align: center;
+}
+
+.sidebar-credit strong {
+  color: #ffffff;
+  font-weight: 600;
 }
 
 /* ========================================================
@@ -1930,5 +1964,145 @@ body {
   .tf-row {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+/* ========================================================
+   TIM PENGEMBANG & LOGO PRODI (BERANDA)
+======================================================== */
+.team-card {
+  margin-top: 22px;
+}
+
+.team-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.team-header-info {
+  flex: 1;
+  min-width: 240px;
+}
+
+.team-badge {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-light);
+  border-radius: 99px;
+  padding: 3px 11px;
+  margin-bottom: 8px;
+}
+
+.team-card .team-header h3 {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 4px;
+}
+
+.team-header-info p {
+  font-size: 14px;
+  color: var(--text-2);
+  margin: 0;
+}
+
+.team-logo-wrap {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.team-logo-wrap img {
+  display: block;
+  height: 52px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+}
+
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s,
+    transform 0.15s;
+}
+
+.team-member:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-1px);
+}
+
+.team-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  letter-spacing: 0.03em;
+}
+
+.team-meta {
+  min-width: 0;
+}
+
+.team-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-1);
+  line-height: 1.35;
+}
+
+.team-npm {
+  font-size: 13.5px;
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+  margin-top: 2px;
+}
+
+@media (max-width: 600px) {
+  .team-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .team-logo-wrap {
+    width: 100%;
+  }
+  .team-logo-wrap img {
+    height: 44px;
   }
 }
